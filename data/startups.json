@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "startup-001",
+    "name": "Quantum Vertex",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=QV",
+    "sector": "DevTools",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Austin",
+    "website": "https://startup-001.example"
+  },
+  {
+    "id": "startup-002",
+    "name": "Orbit Health Labs",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=OH",
+    "sector": "Proptech",
+    "funding": 1200,
+    "fundingDisplay": "$1.2B",
+    "hq": "Singapore",
+    "website": "https://startup-002.example"
+  },
+  {
+    "id": "startup-003",
+    "name": "Nimbus Platform Technologies",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=NP",
+    "sector": "DevTools",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Singapore",
+    "website": "https://startup-003.example"
+  },
+  {
+    "id": "startup-004",
+    "name": "Apex Capital Ventures",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=AC",
+    "sector": "Proptech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Sydney",
+    "website": "https://startup-004.example"
+  },
+  {
+    "id": "startup-005",
+    "name": "Nova Systems Holdings",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=NS",
+    "sector": "Insurtech",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "London",
+    "website": "https://startup-005.example"
+  },
+  {
+    "id": "startup-006",
+    "name": "Pulse Vertex Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=PV",
+    "sector": "Fintech",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-006.example"
+  },
+  {
+    "id": "startup-007",
+    "name": "Fathom Capital Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=FC",
+    "sector": "Edtech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "San Francisco",
+    "website": "https://startup-007.example"
+  },
+  {
+    "id": "startup-008",
+    "name": "Orbit Cloud Global",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=OC",
+    "sector": "AI",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "New York",
+    "website": "https://startup-008.example"
+  },
+  {
+    "id": "startup-009",
+    "name": "Summit Secure",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SS",
+    "sector": "E-commerce",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Boston",
+    "website": "https://startup-009.example"
+  },
+  {
+    "id": "startup-010",
+    "name": "Glide Energy Technologies",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=GE",
+    "sector": "Biotech",
+    "funding": 180,
+    "fundingDisplay": "$180M",
+    "hq": "Hyderabad",
+    "website": "https://startup-010.example"
+  },
+  {
+    "id": "startup-011",
+    "name": "Apex Energy Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=AE",
+    "sector": "Edtech",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Toronto",
+    "website": "https://startup-011.example"
+  },
+  {
+    "id": "startup-012",
+    "name": "Pulse Labs Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=PL",
+    "sector": "E-commerce",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Seattle",
+    "website": "https://startup-012.example"
+  },
+  {
+    "id": "startup-013",
+    "name": "Harbor Systems Global",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=HS",
+    "sector": "Cybersecurity",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Berlin",
+    "website": "https://startup-013.example"
+  },
+  {
+    "id": "startup-014",
+    "name": "Nimbus Platform Ventures",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=NP",
+    "sector": "Mobility",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "London",
+    "website": "https://startup-014.example"
+  },
+  {
+    "id": "startup-015",
+    "name": "Venture Studio Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=VS",
+    "sector": "Proptech",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "London",
+    "website": "https://startup-015.example"
+  },
+  {
+    "id": "startup-016",
+    "name": "Nova Flow Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=NF",
+    "sector": "AI",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Tokyo",
+    "website": "https://startup-016.example"
+  },
+  {
+    "id": "startup-017",
+    "name": "Cipher Systems",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=CS",
+    "sector": "Agritech",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Singapore",
+    "website": "https://startup-017.example"
+  },
+  {
+    "id": "startup-018",
+    "name": "Prism Pulse Global",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=PP",
+    "sector": "Media",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "London",
+    "website": "https://startup-018.example"
+  },
+  {
+    "id": "startup-019",
+    "name": "Magnet Mobility Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=MM",
+    "sector": "Healthtech",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Toronto",
+    "website": "https://startup-019.example"
+  },
+  {
+    "id": "startup-020",
+    "name": "Prism Health Ventures",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=PH",
+    "sector": "DevTools",
+    "funding": 1200,
+    "fundingDisplay": "$1.2B",
+    "hq": "Toronto",
+    "website": "https://startup-020.example"
+  },
+  {
+    "id": "startup-021",
+    "name": "Nova Field Ventures",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=NF",
+    "sector": "SaaS",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Pune",
+    "website": "https://startup-021.example"
+  },
+  {
+    "id": "startup-022",
+    "name": "Cobalt Logistics Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=CL",
+    "sector": "SaaS",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Pune",
+    "website": "https://startup-022.example"
+  },
+  {
+    "id": "startup-023",
+    "name": "Orbit Secure",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=OS",
+    "sector": "Climate",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Paris",
+    "website": "https://startup-023.example"
+  },
+  {
+    "id": "startup-024",
+    "name": "Atlas Mobility",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=AM",
+    "sector": "Edtech",
+    "funding": 2400,
+    "fundingDisplay": "$2.4B",
+    "hq": "Chennai",
+    "website": "https://startup-024.example"
+  },
+  {
+    "id": "startup-025",
+    "name": "Horizon Labs Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=HL",
+    "sector": "Edtech",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "Tokyo",
+    "website": "https://startup-025.example"
+  },
+  {
+    "id": "startup-026",
+    "name": "Signal Energy Labs",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=SE",
+    "sector": "Proptech",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Seattle",
+    "website": "https://startup-026.example"
+  },
+  {
+    "id": "startup-027",
+    "name": "Beacon Commerce Labs",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=BC",
+    "sector": "Healthtech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-027.example"
+  },
+  {
+    "id": "startup-028",
+    "name": "Cobalt Field Technologies",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=CF",
+    "sector": "E-commerce",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Tokyo",
+    "website": "https://startup-028.example"
+  },
+  {
+    "id": "startup-029",
+    "name": "Summit Pulse Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SP",
+    "sector": "Retail",
+    "funding": 1800,
+    "fundingDisplay": "$1.8B",
+    "hq": "Tel Aviv",
+    "website": "https://startup-029.example"
+  },
+  {
+    "id": "startup-030",
+    "name": "Horizon Markets Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=HM",
+    "sector": "Agritech",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Delhi",
+    "website": "https://startup-030.example"
+  },
+  {
+    "id": "startup-031",
+    "name": "Echo Analytics Technologies",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=EA",
+    "sector": "Fintech",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Tokyo",
+    "website": "https://startup-031.example"
+  },
+  {
+    "id": "startup-032",
+    "name": "Drift Cloud Ventures",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=DC",
+    "sector": "E-commerce",
+    "funding": 1800,
+    "fundingDisplay": "$1.8B",
+    "hq": "Pune",
+    "website": "https://startup-032.example"
+  },
+  {
+    "id": "startup-033",
+    "name": "Prism Field Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=PF",
+    "sector": "E-commerce",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-033.example"
+  },
+  {
+    "id": "startup-034",
+    "name": "Glide Energy Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=GE",
+    "sector": "Proptech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Bangalore",
+    "website": "https://startup-034.example"
+  },
+  {
+    "id": "startup-035",
+    "name": "Atlas Vertex Technologies",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=AV",
+    "sector": "Biotech",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Seattle",
+    "website": "https://startup-035.example"
+  },
+  {
+    "id": "startup-036",
+    "name": "Forge Vertex Holdings",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=FV",
+    "sector": "Biotech",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Mumbai",
+    "website": "https://startup-036.example"
+  },
+  {
+    "id": "startup-037",
+    "name": "Apex Studio Technologies",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=AS",
+    "sector": "E-commerce",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "San Francisco",
+    "website": "https://startup-037.example"
+  },
+  {
+    "id": "startup-038",
+    "name": "Fathom Systems Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=FS",
+    "sector": "AI",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Mumbai",
+    "website": "https://startup-038.example"
+  },
+  {
+    "id": "startup-039",
+    "name": "Horizon Field Holdings",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=HF",
+    "sector": "Mobility",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Boston",
+    "website": "https://startup-039.example"
+  },
+  {
+    "id": "startup-040",
+    "name": "Harbor Stack",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=HS",
+    "sector": "Proptech",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Austin",
+    "website": "https://startup-040.example"
+  },
+  {
+    "id": "startup-041",
+    "name": "Summit Works Technologies",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=SW",
+    "sector": "Mobility",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Mumbai",
+    "website": "https://startup-041.example"
+  },
+  {
+    "id": "startup-042",
+    "name": "Harbor Data Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=HD",
+    "sector": "Energy",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "London",
+    "website": "https://startup-042.example"
+  },
+  {
+    "id": "startup-043",
+    "name": "Cipher Energy Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=CE",
+    "sector": "AI",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Toronto",
+    "website": "https://startup-043.example"
+  },
+  {
+    "id": "startup-044",
+    "name": "Venture Commerce Technologies",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=VC",
+    "sector": "DevTools",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Berlin",
+    "website": "https://startup-044.example"
+  },
+  {
+    "id": "startup-045",
+    "name": "Fathom Health Global",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=FH",
+    "sector": "E-commerce",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Dubai",
+    "website": "https://startup-045.example"
+  },
+  {
+    "id": "startup-046",
+    "name": "Fathom Commerce Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=FC",
+    "sector": "Cybersecurity",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "New York",
+    "website": "https://startup-046.example"
+  },
+  {
+    "id": "startup-047",
+    "name": "Forge Commerce Holdings",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=FC",
+    "sector": "Logistics",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "New York",
+    "website": "https://startup-047.example"
+  },
+  {
+    "id": "startup-048",
+    "name": "Beacon Systems Technologies",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=BS",
+    "sector": "Proptech",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Sydney",
+    "website": "https://startup-048.example"
+  },
+  {
+    "id": "startup-049",
+    "name": "Beacon Pulse Technologies",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=BP",
+    "sector": "E-commerce",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Berlin",
+    "website": "https://startup-049.example"
+  },
+  {
+    "id": "startup-050",
+    "name": "Canopy Flow Ventures",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=CF",
+    "sector": "Gaming",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "San Francisco",
+    "website": "https://startup-050.example"
+  },
+  {
+    "id": "startup-051",
+    "name": "Pulse Markets Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=PM",
+    "sector": "AI",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Berlin",
+    "website": "https://startup-051.example"
+  },
+  {
+    "id": "startup-052",
+    "name": "North AI Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=NA",
+    "sector": "Cybersecurity",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Pune",
+    "website": "https://startup-052.example"
+  },
+  {
+    "id": "startup-053",
+    "name": "Lumen Energy Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=LE",
+    "sector": "E-commerce",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Boston",
+    "website": "https://startup-053.example"
+  },
+  {
+    "id": "startup-054",
+    "name": "Orbit Secure Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=OS",
+    "sector": "Edtech",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Seattle",
+    "website": "https://startup-054.example"
+  },
+  {
+    "id": "startup-055",
+    "name": "Cobalt Vertex Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=CV",
+    "sector": "Gaming",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Dubai",
+    "website": "https://startup-055.example"
+  },
+  {
+    "id": "startup-056",
+    "name": "Nimbus Stack Ventures",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=NS",
+    "sector": "Media",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Sydney",
+    "website": "https://startup-056.example"
+  },
+  {
+    "id": "startup-057",
+    "name": "Beacon Studio Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=BS",
+    "sector": "Proptech",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Tokyo",
+    "website": "https://startup-057.example"
+  },
+  {
+    "id": "startup-058",
+    "name": "North Systems Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=NS",
+    "sector": "Retail",
+    "funding": 180,
+    "fundingDisplay": "$180M",
+    "hq": "Austin",
+    "website": "https://startup-058.example"
+  },
+  {
+    "id": "startup-059",
+    "name": "Forge Labs Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=FL",
+    "sector": "Mobility",
+    "funding": 2800,
+    "fundingDisplay": "$2.8B",
+    "hq": "Toronto",
+    "website": "https://startup-059.example"
+  },
+  {
+    "id": "startup-060",
+    "name": "Summit Studio Labs",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SS",
+    "sector": "Biotech",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Singapore",
+    "website": "https://startup-060.example"
+  },
+  {
+    "id": "startup-061",
+    "name": "Nimbus Labs Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=NL",
+    "sector": "AI",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Toronto",
+    "website": "https://startup-061.example"
+  },
+  {
+    "id": "startup-062",
+    "name": "Magnet Systems Technologies",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=MS",
+    "sector": "Mobility",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Dubai",
+    "website": "https://startup-062.example"
+  },
+  {
+    "id": "startup-063",
+    "name": "Keystone Pulse Labs",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=KP",
+    "sector": "Fintech",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Dubai",
+    "website": "https://startup-063.example"
+  },
+  {
+    "id": "startup-064",
+    "name": "Horizon Flow Global",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=HF",
+    "sector": "Biotech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Pune",
+    "website": "https://startup-064.example"
+  },
+  {
+    "id": "startup-065",
+    "name": "Spark Capital Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=SC",
+    "sector": "Agritech",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Hyderabad",
+    "website": "https://startup-065.example"
+  },
+  {
+    "id": "startup-066",
+    "name": "Fathom Cloud Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=FC",
+    "sector": "Edtech",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Dubai",
+    "website": "https://startup-066.example"
+  },
+  {
+    "id": "startup-067",
+    "name": "Prism Health Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=PH",
+    "sector": "Media",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Singapore",
+    "website": "https://startup-067.example"
+  },
+  {
+    "id": "startup-068",
+    "name": "Drift Works Labs",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=DW",
+    "sector": "DevTools",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Chennai",
+    "website": "https://startup-068.example"
+  },
+  {
+    "id": "startup-069",
+    "name": "North Markets Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=NM",
+    "sector": "Mobility",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "London",
+    "website": "https://startup-069.example"
+  },
+  {
+    "id": "startup-070",
+    "name": "North Flow Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=NF",
+    "sector": "Consumer",
+    "funding": 1800,
+    "fundingDisplay": "$1.8B",
+    "hq": "Delhi",
+    "website": "https://startup-070.example"
+  },
+  {
+    "id": "startup-071",
+    "name": "Cipher Labs Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=CL",
+    "sector": "SaaS",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "London",
+    "website": "https://startup-071.example"
+  },
+  {
+    "id": "startup-072",
+    "name": "Prism Stack Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=PS",
+    "sector": "SaaS",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Seattle",
+    "website": "https://startup-072.example"
+  },
+  {
+    "id": "startup-073",
+    "name": "North Commerce",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=NC",
+    "sector": "Cybersecurity",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Hyderabad",
+    "website": "https://startup-073.example"
+  },
+  {
+    "id": "startup-074",
+    "name": "Magnet Vertex Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=MV",
+    "sector": "Fintech",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Bangalore",
+    "website": "https://startup-074.example"
+  },
+  {
+    "id": "startup-075",
+    "name": "Canopy Health Technologies",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=CH",
+    "sector": "Edtech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "London",
+    "website": "https://startup-075.example"
+  },
+  {
+    "id": "startup-076",
+    "name": "Fathom Capital Global 76",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=FC",
+    "sector": "Logistics",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "San Francisco",
+    "website": "https://startup-076.example"
+  },
+  {
+    "id": "startup-077",
+    "name": "Lucid Markets Ventures",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=LM",
+    "sector": "Media",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "London",
+    "website": "https://startup-077.example"
+  },
+  {
+    "id": "startup-078",
+    "name": "Signal AI Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=SA",
+    "sector": "Logistics",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Singapore",
+    "website": "https://startup-078.example"
+  },
+  {
+    "id": "startup-079",
+    "name": "Horizon Platform Labs",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=HP",
+    "sector": "Logistics",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Hyderabad",
+    "website": "https://startup-079.example"
+  },
+  {
+    "id": "startup-080",
+    "name": "Forge Vertex Holdings 80",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=FV",
+    "sector": "Climate",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Bangalore",
+    "website": "https://startup-080.example"
+  },
+  {
+    "id": "startup-081",
+    "name": "Cipher Vertex Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=CV",
+    "sector": "Edtech",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "San Francisco",
+    "website": "https://startup-081.example"
+  },
+  {
+    "id": "startup-082",
+    "name": "Vertex Health Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=VH",
+    "sector": "Logistics",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Austin",
+    "website": "https://startup-082.example"
+  },
+  {
+    "id": "startup-083",
+    "name": "Origin Energy Labs",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=OE",
+    "sector": "Retail",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Chennai",
+    "website": "https://startup-083.example"
+  },
+  {
+    "id": "startup-084",
+    "name": "Spark Works Labs",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SW",
+    "sector": "DevTools",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Chennai",
+    "website": "https://startup-084.example"
+  },
+  {
+    "id": "startup-085",
+    "name": "Lucid Flow Labs",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=LF",
+    "sector": "Fintech",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Dubai",
+    "website": "https://startup-085.example"
+  },
+  {
+    "id": "startup-086",
+    "name": "Atlas Networks Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=AN",
+    "sector": "AI",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "San Francisco",
+    "website": "https://startup-086.example"
+  },
+  {
+    "id": "startup-087",
+    "name": "Summit Flow",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=SF",
+    "sector": "Healthtech",
+    "funding": 3800,
+    "fundingDisplay": "$3.8B",
+    "hq": "Pune",
+    "website": "https://startup-087.example"
+  },
+  {
+    "id": "startup-088",
+    "name": "Signal Stack Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=SS",
+    "sector": "Mobility",
+    "funding": 3200,
+    "fundingDisplay": "$3.2B",
+    "hq": "Bangalore",
+    "website": "https://startup-088.example"
+  },
+  {
+    "id": "startup-089",
+    "name": "Quantum Pulse Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=QP",
+    "sector": "E-commerce",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Austin",
+    "website": "https://startup-089.example"
+  },
+  {
+    "id": "startup-090",
+    "name": "Magnet Networks Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=MN",
+    "sector": "Fintech",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Paris",
+    "website": "https://startup-090.example"
+  },
+  {
+    "id": "startup-091",
+    "name": "Canopy Pulse Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=CP",
+    "sector": "DevTools",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Tokyo",
+    "website": "https://startup-091.example"
+  },
+  {
+    "id": "startup-092",
+    "name": "Harbor Capital Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=HC",
+    "sector": "Fintech",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Dubai",
+    "website": "https://startup-092.example"
+  },
+  {
+    "id": "startup-093",
+    "name": "Atlas Markets Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=AM",
+    "sector": "Healthtech",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Delhi",
+    "website": "https://startup-093.example"
+  },
+  {
+    "id": "startup-094",
+    "name": "Beacon Works Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=BW",
+    "sector": "Biotech",
+    "funding": 3800,
+    "fundingDisplay": "$3.8B",
+    "hq": "Sydney",
+    "website": "https://startup-094.example"
+  },
+  {
+    "id": "startup-095",
+    "name": "Apex Analytics Labs",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=AA",
+    "sector": "E-commerce",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "Paris",
+    "website": "https://startup-095.example"
+  },
+  {
+    "id": "startup-096",
+    "name": "Fathom Health Global 96",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=FH",
+    "sector": "Insurtech",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "San Francisco",
+    "website": "https://startup-096.example"
+  },
+  {
+    "id": "startup-097",
+    "name": "Lumen Platform Labs",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=LP",
+    "sector": "Cybersecurity",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Seattle",
+    "website": "https://startup-097.example"
+  },
+  {
+    "id": "startup-098",
+    "name": "Magnet Capital Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=MC",
+    "sector": "AI",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "London",
+    "website": "https://startup-098.example"
+  },
+  {
+    "id": "startup-099",
+    "name": "Horizon Platform Holdings",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=HP",
+    "sector": "SaaS",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Paris",
+    "website": "https://startup-099.example"
+  },
+  {
+    "id": "startup-100",
+    "name": "Beacon Cloud",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=BC",
+    "sector": "Agritech",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Toronto",
+    "website": "https://startup-100.example"
+  },
+  {
+    "id": "startup-101",
+    "name": "Drift Pulse",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=DP",
+    "sector": "DevTools",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-101.example"
+  },
+  {
+    "id": "startup-102",
+    "name": "Lucid AI Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=LA",
+    "sector": "Gaming",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Paris",
+    "website": "https://startup-102.example"
+  },
+  {
+    "id": "startup-103",
+    "name": "Horizon Capital Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=HC",
+    "sector": "Agritech",
+    "funding": 180,
+    "fundingDisplay": "$180M",
+    "hq": "Dubai",
+    "website": "https://startup-103.example"
+  },
+  {
+    "id": "startup-104",
+    "name": "Beacon Works",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=BW",
+    "sector": "Insurtech",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "Boston",
+    "website": "https://startup-104.example"
+  },
+  {
+    "id": "startup-105",
+    "name": "Cipher Cloud",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=CC",
+    "sector": "Cybersecurity",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Tokyo",
+    "website": "https://startup-105.example"
+  },
+  {
+    "id": "startup-106",
+    "name": "Canopy Mobility Holdings",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=CM",
+    "sector": "Agritech",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Boston",
+    "website": "https://startup-106.example"
+  },
+  {
+    "id": "startup-107",
+    "name": "Canopy Cloud",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=CC",
+    "sector": "Fintech",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-107.example"
+  },
+  {
+    "id": "startup-108",
+    "name": "Fathom Studio Holdings",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=FS",
+    "sector": "AI",
+    "funding": 2100,
+    "fundingDisplay": "$2.1B",
+    "hq": "Toronto",
+    "website": "https://startup-108.example"
+  },
+  {
+    "id": "startup-109",
+    "name": "Glide Ledger Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=GL",
+    "sector": "Retail",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Pune",
+    "website": "https://startup-109.example"
+  },
+  {
+    "id": "startup-110",
+    "name": "Summit Mobility Holdings",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SM",
+    "sector": "E-commerce",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Pune",
+    "website": "https://startup-110.example"
+  },
+  {
+    "id": "startup-111",
+    "name": "Echo Data",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=ED",
+    "sector": "Climate",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Chennai",
+    "website": "https://startup-111.example"
+  },
+  {
+    "id": "startup-112",
+    "name": "North Markets Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=NM",
+    "sector": "Biotech",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Tokyo",
+    "website": "https://startup-112.example"
+  },
+  {
+    "id": "startup-113",
+    "name": "Canopy Mobility Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=CM",
+    "sector": "DevTools",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-113.example"
+  },
+  {
+    "id": "startup-114",
+    "name": "Harbor Ledger Ventures",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=HL",
+    "sector": "DevTools",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Mumbai",
+    "website": "https://startup-114.example"
+  },
+  {
+    "id": "startup-115",
+    "name": "Lumen Mobility Ventures",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=LM",
+    "sector": "Logistics",
+    "funding": 2400,
+    "fundingDisplay": "$2.4B",
+    "hq": "London",
+    "website": "https://startup-115.example"
+  },
+  {
+    "id": "startup-116",
+    "name": "Pulse Commerce Labs",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=PC",
+    "sector": "Media",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Berlin",
+    "website": "https://startup-116.example"
+  },
+  {
+    "id": "startup-117",
+    "name": "Fathom Energy Global",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=FE",
+    "sector": "Agritech",
+    "funding": 180,
+    "fundingDisplay": "$180M",
+    "hq": "Hyderabad",
+    "website": "https://startup-117.example"
+  },
+  {
+    "id": "startup-118",
+    "name": "Orbit Platform",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=OP",
+    "sector": "AI",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Dubai",
+    "website": "https://startup-118.example"
+  },
+  {
+    "id": "startup-119",
+    "name": "Cobalt Field",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=CF",
+    "sector": "Climate",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Mumbai",
+    "website": "https://startup-119.example"
+  },
+  {
+    "id": "startup-120",
+    "name": "Drift Energy Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=DE",
+    "sector": "Fintech",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Seattle",
+    "website": "https://startup-120.example"
+  },
+  {
+    "id": "startup-121",
+    "name": "Fathom Analytics",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=FA",
+    "sector": "Retail",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "San Francisco",
+    "website": "https://startup-121.example"
+  },
+  {
+    "id": "startup-122",
+    "name": "Quantum Energy Technologies",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=QE",
+    "sector": "Mobility",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Sydney",
+    "website": "https://startup-122.example"
+  },
+  {
+    "id": "startup-123",
+    "name": "Signal Platform Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=SP",
+    "sector": "Insurtech",
+    "funding": 2800,
+    "fundingDisplay": "$2.8B",
+    "hq": "Berlin",
+    "website": "https://startup-123.example"
+  },
+  {
+    "id": "startup-124",
+    "name": "Apex Stack Labs",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=AS",
+    "sector": "Healthtech",
+    "funding": 1800,
+    "fundingDisplay": "$1.8B",
+    "hq": "Berlin",
+    "website": "https://startup-124.example"
+  },
+  {
+    "id": "startup-125",
+    "name": "Drift Data Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=DD",
+    "sector": "Climate",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "New York",
+    "website": "https://startup-125.example"
+  },
+  {
+    "id": "startup-126",
+    "name": "Apex Energy",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=AE",
+    "sector": "Retail",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "Berlin",
+    "website": "https://startup-126.example"
+  },
+  {
+    "id": "startup-127",
+    "name": "Origin Health Labs",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=OH",
+    "sector": "Biotech",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Boston",
+    "website": "https://startup-127.example"
+  },
+  {
+    "id": "startup-128",
+    "name": "Cipher Data Technologies",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=CD",
+    "sector": "Media",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "London",
+    "website": "https://startup-128.example"
+  },
+  {
+    "id": "startup-129",
+    "name": "Canopy Platform Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=CP",
+    "sector": "Consumer",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "New York",
+    "website": "https://startup-129.example"
+  },
+  {
+    "id": "startup-130",
+    "name": "Glide Ledger Technologies 130",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=GL",
+    "sector": "Logistics",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Berlin",
+    "website": "https://startup-130.example"
+  },
+  {
+    "id": "startup-131",
+    "name": "Harbor Analytics Holdings",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=HA",
+    "sector": "Agritech",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Delhi",
+    "website": "https://startup-131.example"
+  },
+  {
+    "id": "startup-132",
+    "name": "Lumen Health Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=LH",
+    "sector": "Biotech",
+    "funding": 3200,
+    "fundingDisplay": "$3.2B",
+    "hq": "Berlin",
+    "website": "https://startup-132.example"
+  },
+  {
+    "id": "startup-133",
+    "name": "Summit Markets Ventures",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=SM",
+    "sector": "Agritech",
+    "funding": 2100,
+    "fundingDisplay": "$2.1B",
+    "hq": "Sydney",
+    "website": "https://startup-133.example"
+  },
+  {
+    "id": "startup-134",
+    "name": "Canopy Energy Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=CE",
+    "sector": "Biotech",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Chennai",
+    "website": "https://startup-134.example"
+  },
+  {
+    "id": "startup-135",
+    "name": "Forge Ledger Labs",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=FL",
+    "sector": "Agritech",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Toronto",
+    "website": "https://startup-135.example"
+  },
+  {
+    "id": "startup-136",
+    "name": "Lumen Commerce Ventures",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=LC",
+    "sector": "Logistics",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Seattle",
+    "website": "https://startup-136.example"
+  },
+  {
+    "id": "startup-137",
+    "name": "Lumen Studio Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=LS",
+    "sector": "SaaS",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Singapore",
+    "website": "https://startup-137.example"
+  },
+  {
+    "id": "startup-138",
+    "name": "Prism Markets Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=PM",
+    "sector": "Biotech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "San Francisco",
+    "website": "https://startup-138.example"
+  },
+  {
+    "id": "startup-139",
+    "name": "Keystone Energy Technologies",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=KE",
+    "sector": "AI",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-139.example"
+  },
+  {
+    "id": "startup-140",
+    "name": "Signal Data Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=SD",
+    "sector": "Retail",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Chennai",
+    "website": "https://startup-140.example"
+  },
+  {
+    "id": "startup-141",
+    "name": "North Ledger Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=NL",
+    "sector": "Insurtech",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Sydney",
+    "website": "https://startup-141.example"
+  },
+  {
+    "id": "startup-142",
+    "name": "Magnet Logistics Holdings",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=ML",
+    "sector": "E-commerce",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-142.example"
+  },
+  {
+    "id": "startup-143",
+    "name": "Venture Studio Labs",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=VS",
+    "sector": "Agritech",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Singapore",
+    "website": "https://startup-143.example"
+  },
+  {
+    "id": "startup-144",
+    "name": "Pulse Data Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=PD",
+    "sector": "Consumer",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "London",
+    "website": "https://startup-144.example"
+  },
+  {
+    "id": "startup-145",
+    "name": "Apex Flow Labs",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=AF",
+    "sector": "Biotech",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-145.example"
+  },
+  {
+    "id": "startup-146",
+    "name": "Beacon Health Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=BH",
+    "sector": "Fintech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Chennai",
+    "website": "https://startup-146.example"
+  },
+  {
+    "id": "startup-147",
+    "name": "Harbor Platform Holdings",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=HP",
+    "sector": "Mobility",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "San Francisco",
+    "website": "https://startup-147.example"
+  },
+  {
+    "id": "startup-148",
+    "name": "Lumen Energy Technologies 148",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=LE",
+    "sector": "Biotech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Paris",
+    "website": "https://startup-148.example"
+  },
+  {
+    "id": "startup-149",
+    "name": "Venture Data Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=VD",
+    "sector": "E-commerce",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Boston",
+    "website": "https://startup-149.example"
+  },
+  {
+    "id": "startup-150",
+    "name": "Origin Mobility",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=OM",
+    "sector": "Consumer",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Dubai",
+    "website": "https://startup-150.example"
+  },
+  {
+    "id": "startup-151",
+    "name": "Venture Capital",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=VC",
+    "sector": "Biotech",
+    "funding": 1200,
+    "fundingDisplay": "$1.2B",
+    "hq": "Berlin",
+    "website": "https://startup-151.example"
+  },
+  {
+    "id": "startup-152",
+    "name": "Echo Vertex Technologies",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=EV",
+    "sector": "Fintech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Chennai",
+    "website": "https://startup-152.example"
+  },
+  {
+    "id": "startup-153",
+    "name": "Quantum Capital Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=QC",
+    "sector": "SaaS",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Hyderabad",
+    "website": "https://startup-153.example"
+  },
+  {
+    "id": "startup-154",
+    "name": "Fathom Mobility Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=FM",
+    "sector": "Biotech",
+    "funding": 820,
+    "fundingDisplay": "$820M",
+    "hq": "Singapore",
+    "website": "https://startup-154.example"
+  },
+  {
+    "id": "startup-155",
+    "name": "Summit Energy",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=SE",
+    "sector": "Edtech",
+    "funding": 2400,
+    "fundingDisplay": "$2.4B",
+    "hq": "Toronto",
+    "website": "https://startup-155.example"
+  },
+  {
+    "id": "startup-156",
+    "name": "Drift Platform Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=DP",
+    "sector": "Logistics",
+    "funding": 2800,
+    "fundingDisplay": "$2.8B",
+    "hq": "San Francisco",
+    "website": "https://startup-156.example"
+  },
+  {
+    "id": "startup-157",
+    "name": "Quantum Systems",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=QS",
+    "sector": "Insurtech",
+    "funding": 1800,
+    "fundingDisplay": "$1.8B",
+    "hq": "Paris",
+    "website": "https://startup-157.example"
+  },
+  {
+    "id": "startup-158",
+    "name": "Nova Systems",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=NS",
+    "sector": "Fintech",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Tokyo",
+    "website": "https://startup-158.example"
+  },
+  {
+    "id": "startup-159",
+    "name": "Echo Secure Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=ES",
+    "sector": "Mobility",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Austin",
+    "website": "https://startup-159.example"
+  },
+  {
+    "id": "startup-160",
+    "name": "Keystone Secure Global",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=KS",
+    "sector": "Logistics",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Seattle",
+    "website": "https://startup-160.example"
+  },
+  {
+    "id": "startup-161",
+    "name": "Spark Pulse Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=SP",
+    "sector": "Retail",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "New York",
+    "website": "https://startup-161.example"
+  },
+  {
+    "id": "startup-162",
+    "name": "Drift Labs Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=DL",
+    "sector": "SaaS",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-162.example"
+  },
+  {
+    "id": "startup-163",
+    "name": "Cipher Health",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=CH",
+    "sector": "Mobility",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-163.example"
+  },
+  {
+    "id": "startup-164",
+    "name": "Apex Stack Holdings",
+    "logoUrl": "https://placehold.co/96x96/1d4ed8/ffffff.png?text=AS",
+    "sector": "Healthtech",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Austin",
+    "website": "https://startup-164.example"
+  },
+  {
+    "id": "startup-165",
+    "name": "Cipher AI Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=CA",
+    "sector": "SaaS",
+    "funding": 520,
+    "fundingDisplay": "$520M",
+    "hq": "Paris",
+    "website": "https://startup-165.example"
+  },
+  {
+    "id": "startup-166",
+    "name": "Echo Stack Labs",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=ES",
+    "sector": "Logistics",
+    "funding": 1500,
+    "fundingDisplay": "$1.5B",
+    "hq": "Mumbai",
+    "website": "https://startup-166.example"
+  },
+  {
+    "id": "startup-167",
+    "name": "Lumen Works Ventures",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=LW",
+    "sector": "AI",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Berlin",
+    "website": "https://startup-167.example"
+  },
+  {
+    "id": "startup-168",
+    "name": "Orbit Markets Global",
+    "logoUrl": "https://placehold.co/96x96/0ea5e9/ffffff.png?text=OM",
+    "sector": "Biotech",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "London",
+    "website": "https://startup-168.example"
+  },
+  {
+    "id": "startup-169",
+    "name": "Cipher Energy Labs 169",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=CE",
+    "sector": "Mobility",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "San Francisco",
+    "website": "https://startup-169.example"
+  },
+  {
+    "id": "startup-170",
+    "name": "Harbor Vertex",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=HV",
+    "sector": "E-commerce",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "New York",
+    "website": "https://startup-170.example"
+  },
+  {
+    "id": "startup-171",
+    "name": "Harbor Studio Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=HS",
+    "sector": "Mobility",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Mumbai",
+    "website": "https://startup-171.example"
+  },
+  {
+    "id": "startup-172",
+    "name": "Lumen Networks Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=LN",
+    "sector": "Edtech",
+    "funding": 180,
+    "fundingDisplay": "$180M",
+    "hq": "London",
+    "website": "https://startup-172.example"
+  },
+  {
+    "id": "startup-173",
+    "name": "Fathom Mobility Labs",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=FM",
+    "sector": "Consumer",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Tokyo",
+    "website": "https://startup-173.example"
+  },
+  {
+    "id": "startup-174",
+    "name": "Vertex Capital",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=VC",
+    "sector": "Fintech",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Hyderabad",
+    "website": "https://startup-174.example"
+  },
+  {
+    "id": "startup-175",
+    "name": "Echo Secure Technologies 175",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=ES",
+    "sector": "Biotech",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Pune",
+    "website": "https://startup-175.example"
+  },
+  {
+    "id": "startup-176",
+    "name": "Venture Networks Holdings",
+    "logoUrl": "https://placehold.co/96x96/0b1b3a/ffffff.png?text=VN",
+    "sector": "Energy",
+    "funding": 400,
+    "fundingDisplay": "$400M",
+    "hq": "Pune",
+    "website": "https://startup-176.example"
+  },
+  {
+    "id": "startup-177",
+    "name": "Summit Platform Global",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=SP",
+    "sector": "E-commerce",
+    "funding": 3200,
+    "fundingDisplay": "$3.2B",
+    "hq": "Bangalore",
+    "website": "https://startup-177.example"
+  },
+  {
+    "id": "startup-178",
+    "name": "Apex Commerce Technologies",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=AC",
+    "sector": "Logistics",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "New York",
+    "website": "https://startup-178.example"
+  },
+  {
+    "id": "startup-179",
+    "name": "Venture Labs Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=VL",
+    "sector": "Consumer",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Singapore",
+    "website": "https://startup-179.example"
+  },
+  {
+    "id": "startup-180",
+    "name": "Venture Analytics Technologies",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=VA",
+    "sector": "Climate",
+    "funding": 55,
+    "fundingDisplay": "$55M",
+    "hq": "Bangalore",
+    "website": "https://startup-180.example"
+  },
+  {
+    "id": "startup-181",
+    "name": "Quantum Logistics Holdings",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=QL",
+    "sector": "Media",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Bangalore",
+    "website": "https://startup-181.example"
+  },
+  {
+    "id": "startup-182",
+    "name": "Nimbus Stack",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=NS",
+    "sector": "Edtech",
+    "funding": 90,
+    "fundingDisplay": "$90M",
+    "hq": "Seattle",
+    "website": "https://startup-182.example"
+  },
+  {
+    "id": "startup-183",
+    "name": "Apex Platform",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=AP",
+    "sector": "Agritech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Austin",
+    "website": "https://startup-183.example"
+  },
+  {
+    "id": "startup-184",
+    "name": "Apex Analytics Ventures",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=AA",
+    "sector": "Mobility",
+    "funding": 12,
+    "fundingDisplay": "$12M",
+    "hq": "Mumbai",
+    "website": "https://startup-184.example"
+  },
+  {
+    "id": "startup-185",
+    "name": "Apex Platform Technologies",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=AP",
+    "sector": "DevTools",
+    "funding": 320,
+    "fundingDisplay": "$320M",
+    "hq": "Austin",
+    "website": "https://startup-185.example"
+  },
+  {
+    "id": "startup-186",
+    "name": "Apex Markets Technologies",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=AM",
+    "sector": "Logistics",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Hyderabad",
+    "website": "https://startup-186.example"
+  },
+  {
+    "id": "startup-187",
+    "name": "Lumen Cloud Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=LC",
+    "sector": "Logistics",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Hyderabad",
+    "website": "https://startup-187.example"
+  },
+  {
+    "id": "startup-188",
+    "name": "Harbor Secure Labs",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=HS",
+    "sector": "Healthtech",
+    "funding": 75,
+    "fundingDisplay": "$75M",
+    "hq": "Boston",
+    "website": "https://startup-188.example"
+  },
+  {
+    "id": "startup-189",
+    "name": "Magnet Stack Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=MS",
+    "sector": "Fintech",
+    "funding": 650,
+    "fundingDisplay": "$650M",
+    "hq": "Berlin",
+    "website": "https://startup-189.example"
+  },
+  {
+    "id": "startup-190",
+    "name": "Magnet Data Global",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=MD",
+    "sector": "Agritech",
+    "funding": 18,
+    "fundingDisplay": "$18M",
+    "hq": "Hyderabad",
+    "website": "https://startup-190.example"
+  },
+  {
+    "id": "startup-191",
+    "name": "Atlas Systems Holdings",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=AS",
+    "sector": "Energy",
+    "funding": 1000,
+    "fundingDisplay": "$1.0B",
+    "hq": "Chennai",
+    "website": "https://startup-191.example"
+  },
+  {
+    "id": "startup-192",
+    "name": "Glide Energy Global",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=GE",
+    "sector": "Biotech",
+    "funding": 150,
+    "fundingDisplay": "$150M",
+    "hq": "Tel Aviv",
+    "website": "https://startup-192.example"
+  },
+  {
+    "id": "startup-193",
+    "name": "Horizon Labs Global 193",
+    "logoUrl": "https://placehold.co/96x96/0f172a/ffffff.png?text=HL",
+    "sector": "Logistics",
+    "funding": 260,
+    "fundingDisplay": "$260M",
+    "hq": "Mumbai",
+    "website": "https://startup-193.example"
+  },
+  {
+    "id": "startup-194",
+    "name": "Forge Health Ventures",
+    "logoUrl": "https://placehold.co/96x96/3b82f6/ffffff.png?text=FH",
+    "sector": "Gaming",
+    "funding": 220,
+    "fundingDisplay": "$220M",
+    "hq": "Seattle",
+    "website": "https://startup-194.example"
+  },
+  {
+    "id": "startup-195",
+    "name": "Prism Cloud Holdings",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=PC",
+    "sector": "SaaS",
+    "funding": 2400,
+    "fundingDisplay": "$2.4B",
+    "hq": "New York",
+    "website": "https://startup-195.example"
+  },
+  {
+    "id": "startup-196",
+    "name": "Nova Commerce Technologies",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=NC",
+    "sector": "Agritech",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Chennai",
+    "website": "https://startup-196.example"
+  },
+  {
+    "id": "startup-197",
+    "name": "Magnet Ledger Labs",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=ML",
+    "sector": "Edtech",
+    "funding": 2800,
+    "fundingDisplay": "$2.8B",
+    "hq": "London",
+    "website": "https://startup-197.example"
+  },
+  {
+    "id": "startup-198",
+    "name": "Signal Data Labs",
+    "logoUrl": "https://placehold.co/96x96/2563eb/ffffff.png?text=SD",
+    "sector": "AI",
+    "funding": 25,
+    "fundingDisplay": "$25M",
+    "hq": "Tokyo",
+    "website": "https://startup-198.example"
+  },
+  {
+    "id": "startup-199",
+    "name": "Lucid Markets",
+    "logoUrl": "https://placehold.co/96x96/1e3a8a/ffffff.png?text=LM",
+    "sector": "Consumer",
+    "funding": 120,
+    "fundingDisplay": "$120M",
+    "hq": "Seattle",
+    "website": "https://startup-199.example"
+  },
+  {
+    "id": "startup-200",
+    "name": "Prism Platform Labs",
+    "logoUrl": "https://placehold.co/96x96/1f2937/ffffff.png?text=PP",
+    "sector": "Proptech",
+    "funding": 40,
+    "fundingDisplay": "$40M",
+    "hq": "Delhi",
+    "website": "https://startup-200.example"
+  }
+]
