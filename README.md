@@ -72,4 +72,4 @@ Deploy directly on Vercel by importing this repo.
 - Add charts for funding trends and sector comparisons.
 - Build a richer “Compare Startups” view.
 - Add advanced filters (funding range slider, multiple sector tags).
-- Add skeleton loaders + data caching strategies.
+- Add skeleton loaders + data caching strategies...
