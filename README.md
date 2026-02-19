@@ -14,7 +14,7 @@ A polished, content‑directory style web app built with Next.js App Router, Typ
 - Responsive UI + dark mode
 - SEO metadata + sitemap + robots
 
-## 🗂 Dataset
+## Dataset
 
 This project uses a **synthetic dataset** of 200 startups generated via a script.
 It is inspired by the structure of common startup directories (Crunchbase, Dealroom, Tracxn),
